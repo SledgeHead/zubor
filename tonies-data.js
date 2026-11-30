@@ -545,6 +545,66 @@ window.daltonTonies = [
     content: "Three classic spooky stories adapted for young listeners",
     image: "images/tonies/spooky-tales.png",
     purchasePrice: 11.99
+  },
+  {
+    id: "capn-dreambeard",
+    name: "Cap’n Dreambeard",
+    officialName: "Calm x tonies: Cap’n Dreambeard Tonie",
+    displayTitle: "Sleep",
+    brand: "Calm",
+    category: "Sleep",
+    type: "content",
+    status: "owned",
+    acquired: "November 23, 2026",
+    runtime: "45–60 min",
+    content: "Mindfulness, breathwork & winding down",
+    image: "images/tonies/capn-dreambeard.png",
+    purchasePrice: 9.99
+  },
+  {
+    id: "batwheels-bam",
+    name: "Bam",
+    officialName: "DC: Batwheels Tonie",
+    displayTitle: "Batwheels",
+    brand: "DC",
+    category: "Superheroes",
+    type: "content",
+    status: "owned",
+    acquired: "November 23, 2026",
+    runtime: "1 hr",
+    content: "Teamwork, courage & self-confidence",
+    image: "images/tonies/batwheels-bam.png",
+    purchasePrice: 9.99
+  },
+  {
+    id: "wonder-woman",
+    name: "Wonder Woman",
+    officialName: "DC: Wonder Woman Tonie",
+    displayTitle: "Wonder Woman",
+    brand: "DC",
+    category: "Superheroes",
+    type: "content",
+    status: "owned",
+    acquired: "November 23, 2026",
+    runtime: "1 hr 3 min",
+    content: "Leadership, community, teamwork & courage",
+    image: "images/tonies/wonder-woman.png",
+    purchasePrice: 9.99
+  },
+  {
+    id: "miss-piggy",
+    name: "Miss Piggy",
+    officialName: "Disney The Muppets: Miss Piggy Tonie",
+    displayTitle: "The Muppets",
+    brand: "Disney",
+    category: "Disney",
+    type: "content",
+    status: "owned",
+    acquired: "November 23, 2026",
+    runtime: "30 min",
+    content: "Problem solving, determination & teamwork",
+    image: "images/tonies/miss-piggy.png",
+    purchasePrice: 9.99
   }
 ];
 
