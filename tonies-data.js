@@ -627,8 +627,7 @@ window.daltonAccessories = [
 
 window.daltonToniebox = {
   name: "Toniebox 2",
-  color: "Lightning Yellow",
-  acquired: "October 7, 2026",
-  source: "Pokémon Toniebox 2 Starter Set",
-  purchasePrice: 66.33
+  color: "Tropical Teal",
+  acquired: "December 25, 2026",
+  purchasePrice: 117.00
 };
