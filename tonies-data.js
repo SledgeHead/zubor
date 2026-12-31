@@ -753,7 +753,37 @@ window.daltonTonies = [
     content: "Frozen stories, summer fun and sing-along songs",
     image: "images/tonies/olaf.png",
     purchasePrice: 15.95
-  }
+  },
+  {
+    id: "buzz-lightyear",
+    name: "Buzz Lightyear",
+    officialName: "Disney and Pixar Toy Story 2: Buzz Lightyear Tonie",
+    displayTitle: "Toy Story 2",
+    brand: "Disney & Pixar",
+    category: "Disney",
+    type: "content",
+    status: "owned",
+    acquired: "December 25, 2026",
+    runtime: "27 min",
+    content: "Adventure, heroes and sing-along songs",
+    image: "images/tonies/buzz-lightyear.png",
+    purchasePrice: 0.00
+  },
+  {
+    id: "holiday-mickey",
+    name: "Holiday Mickey",
+    officialName: "Disney Holiday Mickey Tonie",
+    displayTitle: "Holiday Mickey",
+    brand: "Disney",
+    category: "Disney",
+    type: "content",
+    status: "owned",
+    acquired: "December 25, 2026",
+    runtime: "30 min",
+    content: "Christmas adventure, holiday traditions and songs from around the world",
+    image: "images/tonies/holiday-mickey.png",
+    purchasePrice: 0.00
+  },
 ];
 
 window.daltonAccessories = [
