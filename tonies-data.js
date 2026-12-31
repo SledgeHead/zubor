@@ -632,6 +632,7 @@ window.daltonTonies = [
     acquired: "December 25, 2026",
     runtime: "Up to 90 min",
     content: "Your own audio, stories and adventures",
+    image: "images/tonies/blue-red-superhero-creative.png",
     purchasePrice: 0.00
   },
   {
